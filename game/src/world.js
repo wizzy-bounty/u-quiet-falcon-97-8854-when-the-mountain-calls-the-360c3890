@@ -2,20 +2,22 @@
 import { makeRng } from './rng.js';
 import { REGION_NAMES, GEAR, QUESTS, FOES } from './data.js';
 
-export const W = 57;
-export const H = 33;
+export const REGION_W = 19;
+export const REGION_H = 11;
+export const W = REGION_W * 3;
+export const H = REGION_H * 3;
 export const key = (x, y) => x + ',' + y;
 
 export function regionAt(x, y) {
-  const col = Math.min(2, Math.floor(x / 19));
-  const row = 2 - Math.min(2, Math.floor(y / 11));
+  const col = Math.min(2, Math.floor(x / REGION_W));
+  const row = 2 - Math.min(2, Math.floor(y / REGION_H));
   return row * 3 + col + 1;
 }
 export const regionName = (id) => REGION_NAMES[id - 1];
 export function regionCenter(id) {
   const col = (id - 1) % 3;
   const rowFromBottom = Math.floor((id - 1) / 3);
-  return { x: col * 19 + 9, y: (2 - rowFromBottom) * 11 + 5 };
+  return { x: col * REGION_W + 9, y: (2 - rowFromBottom) * REGION_H + 5 };
 }
 
 export function generateWorld(seed) {
