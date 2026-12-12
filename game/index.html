@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When the Mountain Calls — ASCII Roguelike</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="shell">
+  <header>
+    <div>
+      <h1>WHEN THE MOUNTAIN CALLS</h1>
+      <p class="tag">An ASCII roguelike of nine regions, one quest, and the changed road home.</p>
+    </div>
+    <div id="seedbox"></div>
+  </header>
+  <section id="layout">
+    <div id="mapwrap">
+      <pre id="map" aria-label="ASCII mountain pass map"></pre>
+      <div id="banner"></div>
+    </div>
+    <aside id="side">
+      <div class="panel" id="quest"></div>
+      <div class="panel" id="vitals"></div>
+      <div class="panel" id="gear"></div>
+      <div class="panel" id="threat"></div>
+      <div class="panel" id="log"></div>
+    </aside>
+  </section>
+  <footer>
+    <span><b>Move / bump</b> WASD · arrows · HJKL</span>
+    <span><b>B</b> brace</span><span><b>F</b> flare</span><span><b>R</b> shoot arrow</span>
+    <span><b>Space</b> wait</span><span><b>E</b> eat ration</span><span><b>N</b> new seed</span>
+    <span class="credit">Original ASCII art &amp; code — no external art pack used.</span>
+  </footer>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
